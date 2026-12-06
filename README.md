@@ -144,13 +144,3 @@ I focus on scalable architecture, secure authentication, multilingual (Arabic/En
 ## 🌐 Languages
 
 Arabic — Native · English — Professional working proficiency
-
-<br/>
-
-<div align="center">
-  <i>Thanks for visiting! Star ⭐ a repo if you like it, or reach out for collaborations.</i>
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hishamrehab&theme=radical" alt="Profile Summary" />
-</div>
-
-> "Code is like humor. When you have to explain it, it's bad." — Cory House
