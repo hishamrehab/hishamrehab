@@ -120,14 +120,6 @@ I focus on scalable architecture, secure authentication, multilingual (Arabic/En
 
 <br/>
 
-## 📈 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hishamrehab&theme=react-dark&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
-</div>
-
-<br/>
-
 ## 📚 Courses
 
 - React — The Complete Guide (Maximilian Schwarzmüller)
